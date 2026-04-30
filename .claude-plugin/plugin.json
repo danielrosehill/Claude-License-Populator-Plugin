@@ -1,0 +1,12 @@
+{
+  "name": "license-populator",
+  "version": "0.1.0",
+  "description": "Recommend, generate, and populate software/content licenses. Reads from a user-managed template store and advises on optimal license choice given desired freedoms and constraints.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "email": "daniel@danielrosehill.co.il"
+  },
+  "homepage": "https://github.com/danielrosehill/Claude-License-Populator-Plugin",
+  "license": "MIT",
+  "keywords": ["licensing", "legal", "open-source", "repo-scaffolding"]
+}
